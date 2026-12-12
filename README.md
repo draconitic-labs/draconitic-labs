@@ -4,30 +4,32 @@
 
 # Draconitic Labs
 
-An independent lab building open-source scientific software and AI tools: metabolic modelling, physics, numerical simulation, machine learning and local-first research instruments.
+Draconitic Labs is an independent lab that builds open-source software for science and AI. You can explore a model in the browser, run a simulation on your computer or check how a set of estimates fits your measurements.
 
-## Projects
+## Explore mathematics and physics
 
-| Project | What it is |
-| --- | --- |
-| [Rashevsky](https://github.com/draconitic-labs/rashevsky) | Genome-scale and kinetic metabolic modelling in Rust: flux balance analysis, knockout screens, flux sampling, SBML kinetics and control analysis, with Python, a desktop app and a [live browser demo](https://draconitic-labs.github.io/rashevsky/). Validated against COBRApy, COPASI and libRoadRunner. |
-| [Consilium](https://github.com/draconitic-labs/consilium) | A free, open-source multi-provider AI harness for local models, provider CLIs and optional APIs, on Windows and Linux. [Download](https://github.com/draconitic-labs/consilium/releases/latest). |
-| [Revelatio Noetica](https://github.com/draconitic-labs/revelatio-noetica) | A living atlas of mathematics and physics: 23 chambers of live GPU visualizations, in native Rust and wgpu. |
-| [Ripple Tank](https://github.com/draconitic-labs/ripple-tank) | A gravity-capillary wave workspace with a shared Rust engine, a native Qt desktop, a WebAssembly browser app and reproducible experiments. |
-| [Tonans](https://github.com/draconitic-labs/tonans) | A local-first microgrid scenario workbench with provenance-rich analysis. |
-| [Ordinata](https://github.com/draconitic-labs/ordinata) | A local inverse-problem and uncertainty evidence workbench. |
-| [Pantheon](https://github.com/draconitic-labs/pantheon) | An atlas of the universe as one continuous map, from Earth to the cosmic web, in 2D and 3D. |
+- [Pantheon](https://github.com/draconitic-labs/pantheon) lets you zoom from Earth to the cosmic web on a continuous map. Switch between a flat atlas and a 3D view.
+- [Revelatio Noetica](https://github.com/draconitic-labs/revelatio-noetica) brings together 23 groups of interactive visualizations, from geometry to theoretical physics. The desktop app draws each view on the GPU using Rust and wgpu.
+- [Ripple Tank](https://github.com/draconitic-labs/ripple-tank) simulates waves shaped by gravity and surface tension. The Qt desktop app and the WebAssembly browser app run the same Rust engine, so you can repeat an experiment in either one.
 
-## On the web
+## Model a system and check the results
 
-- [draconitic.com](https://draconitic.com/): research instruments, references, capability tests and market data
-- [Research](https://draconitic.com/research) and [Labs](https://draconitic.com/labs)
-- [Biochemistry](https://biochemistry.draconitic.com/): biomolecules, catabolism, biosynthesis and an interactive map of metabolism
-- [AI Compendium](https://ai.draconitic.com/): AI systems, research, benchmarks and history, through linked sources
-- [Consilium](https://ai.draconitic.com/consilium)
+- [Ordinata](https://github.com/draconitic-labs/ordinata) estimates unknown parameters from measurements. It saves the inputs, fit and uncertainty together so another person can check the calculation.
+- [Tonans](https://github.com/draconitic-labs/tonans) compares microgrid plans. Change the battery, electricity rates or outage schedule and see how the results change.
+- [Rashevsky](https://github.com/draconitic-labs/rashevsky) models metabolism. Try the [browser demo](https://draconitic-labs.github.io/rashevsky/), or use Python or the desktop app for larger models. The Rust engine supports flux balance analysis, knockout screens, flux sampling, SBML kinetics and control analysis. Its results have been checked against COBRApy, COPASI and libRoadRunner.
+
+## Work with AI models
+
+[Consilium](https://github.com/draconitic-labs/consilium) runs local models and connects to providers through their command-line tools or APIs. [Download it for Windows or Linux](https://github.com/draconitic-labs/consilium/releases/latest), or visit the [Consilium site](https://ai.draconitic.com/consilium).
+
+## Online references
+
+- [Draconitic.com](https://draconitic.com/) collects research tools, references, capability tests and market data. Browse [Research](https://draconitic.com/research) or [Labs](https://draconitic.com/labs).
+- [Biochemistry](https://biochemistry.draconitic.com/) connects biomolecules, catabolism and biosynthesis through an interactive map of metabolism.
+- [AI Compendium](https://ai.draconitic.com/) links AI systems, research, benchmarks and historical events to their sources.
 
 ## Contact
 
-[support@draconitic.com](mailto:support@draconitic.com). If this work is useful to you, you can [support it on Patreon](https://www.patreon.com/zach457).
+Email [support@draconitic.com](mailto:support@draconitic.com) or [support the lab on Patreon](https://www.patreon.com/zach457).
 
-The dragon mark is in [`brand/`](brand/): `draconitic-mark.svg` (vector) and `draconitic-labs-dragon-mark.png` (raster).
+The dragon mark is available as [SVG](brand/draconitic-mark.svg) and [PNG](brand/draconitic-labs-dragon-mark.png) in [`brand/`](brand/).
